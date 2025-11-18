@@ -89,6 +89,7 @@ int main()
 	std::cout << "  Mouse - Look around" << std::endl;
 	std::cout << "  SPACE - Add random sphere" << std::endl;
 	std::cout << "  R - Reset simulation" << std::endl;
+	std::cout << "  P - Start/Stop recording (exports to simulation_export.json)" << std::endl;
 	std::cout << "  ESC - Exit" << std::endl;
 
 	// Main loop
